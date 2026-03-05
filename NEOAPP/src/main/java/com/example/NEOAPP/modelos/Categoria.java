@@ -9,7 +9,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
-
+//Creando tabla con el @entity de categorias
 @Entity
 @Table(name = "categorias")
 public class Categoria {
